@@ -109,6 +109,7 @@ def parse(key, body):
                 a.select_one(".planTab-item-link")["onclick"],
             )[1]
             info = " · ".join(map(text, a.select(".planTab-item-data > span")))
+            speed = re.search(r"\d+(?:\.\d+)?\s*[KM]bps|안심차단", get(a, ".planTab-item-badge"), re.I)
             add(
                 id,
                 get(a, ".planTab-item-title"),
@@ -118,6 +119,7 @@ def parse(key, body):
                     dict.fromkeys(text(p) for p in a.select(".planTab-benefit-cont p"))
                 ),
             )
+            out["seven:" + id]["speed"] = speed.group() if speed else ""
     elif key == "smart":
         for a in b.select('a[href^="/phoneplan/"] article'):
             id = a.parent["href"].split("/")[-1]
