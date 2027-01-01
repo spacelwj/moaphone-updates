@@ -1,0 +1,29 @@
+name: Collect public mobile plans
+on:
+  schedule:
+    - cron: '17 0,6,12,18 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: public-mobile-plans
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read official price lists
+        run: |
+          python3 -m venv "$RUNNER_TEMP/collector"
+          "$RUNNER_TEMP/collector/bin/pip" install --quiet beautifulsoup4==4.14.3
+          "$RUNNER_TEMP/collector/bin/python" collect.py
+      - name: Publish only the validated public feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- feed.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh offers $(date -u +%FT%RZ)" -- feed.json
+          git push origin HEAD:main
