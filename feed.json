@@ -1,5 +1,5 @@
 {
- "time": 1798818070780,
+ "time": 1798847302738,
  "plans": [
   {
    "id": "eg:4b5420454720354720ec8baced948c20353047422b",
@@ -2532,198 +2532,11 @@
    "url": "https://www.idowell.co.kr/rateplan_view.do?no=328"
   },
   {
-   "id": "seven:PD00000324",
+   "id": "seven:PD00000420",
    "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (1GB/200분)",
-   "fee": 4510,
-   "info": "1GB · 200분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00489",
-   "carrier": "SK세븐모바일",
-   "name": "[셀프] LTE 유심 (4GB/2000분)",
-   "fee": 6600,
-   "info": "4GB · 2000분 · 2000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PD00000425",
-   "carrier": "SK세븐모바일",
-   "name": "5G 태블릿 5GB",
-   "fee": 7700,
-   "info": "5GB · 0분 · 0건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00490",
-   "carrier": "SK세븐모바일",
-   "name": "[셀프] LTE 유심 (6GB/2000분)",
-   "fee": 8800,
-   "info": "6GB · 2000분 · 2000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PD00000413",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 복지 유심 (5GB/100분)",
-   "fee": 8800,
-   "info": "5GB · 100분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00500",
-   "carrier": "SK세븐모바일",
-   "name": "[셀프] LTE 유심 (1GB+)",
-   "fee": 9920,
-   "info": "1GB · 기본제공 · 기본제공",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PD00000415",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 안심 (5GB+/1000분)",
-   "fee": 10120,
-   "info": "5GB · 1000분 · 1000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "400Kbps"
-  },
-  {
-   "id": "seven:PD00000423",
-   "carrier": "SK세븐모바일",
-   "name": "5G 태블릿 10GB",
-   "fee": 11000,
-   "info": "10GB · 0분 · 0건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PD00000375",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (9GB/1000분)",
-   "fee": 11900,
-   "info": "9GB · 1000분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PD00000430",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (1GB+/통화맘껏)",
-   "fee": 11000,
-   "info": "1GB · 기본제공 · 기본제공",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PC0RB00586",
-   "carrier": "SK세븐모바일",
-   "name": "5G 안심 (8GB+/2000분)",
-   "fee": 12900,
-   "info": "8GB · 2000분 · 2000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "400Kbps"
-  },
-  {
-   "id": "seven:PD00000424",
-   "carrier": "SK세븐모바일",
-   "name": "5G 태블릿 5GB+",
-   "fee": 12100,
-   "info": "5GB · 0분 · 0건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "400Kbps"
-  },
-  {
-   "id": "seven:PD00000382",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (3GB+/200분)",
-   "fee": 13860,
-   "info": "3GB · 200분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PC0RB00584",
-   "carrier": "SK세븐모바일",
-   "name": "5G 안심 (15GB+/2000분)",
-   "fee": 16900,
-   "info": "15GB · 2000분 · 2000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "400Kbps"
-  },
-  {
-   "id": "seven:PC0RB00588",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (30GB/통화맘껏)",
-   "fee": 22000,
-   "info": "30GB · 기본제공 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00467",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (54GB+/통화맘껏)",
-   "fee": 37900,
-   "info": "54GB · 기본제공 · 기본제공",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PC0RB00465",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (99GB+/통화맘껏)",
-   "fee": 40900,
-   "info": "99GB · 기본제공 · 기본제공",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PD00000421",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (500MB/60분)",
-   "fee": 1900,
-   "info": "500MB · 60분 · 50건",
+   "name": "LTE 유심 (1GB/50분)",
+   "fee": 3300,
+   "info": "1GB · 50분 · 50건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
@@ -2735,160 +2548,6 @@
    "name": "LTE 유심 (3GB/100분)",
    "fee": 4900,
    "info": "3GB · 100분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00504",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 안심차단 (1GB/1000분)",
-   "fee": 5500,
-   "info": "1GB · 1000분 · 1000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "안심차단"
-  },
-  {
-   "id": "seven:PC0RB00502",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 안심차단 (5GB/1000분)",
-   "fee": 7900,
-   "info": "5GB · 1000분 · 1000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "안심차단"
-  },
-  {
-   "id": "seven:PD00000319",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (4GB/2000분)",
-   "fee": 7700,
-   "info": "4GB · 2000분 · 2000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00510",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (15GB/200분)",
-   "fee": 11700,
-   "info": "15GB · 200분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00498",
-   "carrier": "SK세븐모바일",
-   "name": "[셀프] LTE 유심 (8GB/2000분)",
-   "fee": 11000,
-   "info": "8GB · 2000분 · 2000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00508",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (25GB/100분)",
-   "fee": 16300,
-   "info": "25GB · 100분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00493",
-   "carrier": "SK세븐모바일",
-   "name": "[셀프] LTE 유심 (7GB+)",
-   "fee": 16900,
-   "info": "7GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 5GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PC0RB00506",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (25GB/300분)",
-   "fee": 18500,
-   "info": "25GB · 300분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00494",
-   "carrier": "SK세븐모바일",
-   "name": "[셀프] LTE 유심 (15GB+/100분)",
-   "fee": 24200,
-   "info": "15GB · 100분 · 100건",
-   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "3Mbps"
-  },
-  {
-   "id": "seven:PD00000292",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (15GB+/100분)",
-   "fee": 25300,
-   "info": "15GB · 100분 · 100건",
-   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "3Mbps"
-  },
-  {
-   "id": "seven:PD00000317",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (15GB+/통화맘껏)",
-   "fee": 32450,
-   "info": "15GB · 기본제공 · 기본제공",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PD00000341",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (500MB/100분)",
-   "fee": 2900,
-   "info": "500MB · 100분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PD00000284",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (1GB/100분)",
-   "fee": 3900,
-   "info": "1GB · 100분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PD00000420",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (1GB/50분)",
-   "fee": 3300,
-   "info": "1GB · 50분 · 50건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
@@ -2917,44 +2576,11 @@
    "speed": ""
   },
   {
-   "id": "seven:PD00000121",
+   "id": "seven:PC0RB00504",
    "carrier": "SK세븐모바일",
-   "name": "USIM 표준",
-   "fee": 5390,
-   "info": "0MB · 0분 · 0건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00373",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (3GB/1000분)",
-   "fee": 6900,
-   "info": "3GB · 1000분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00556",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (3GB/200분)",
-   "fee": 6900,
-   "info": "3GB · 200분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00503",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 안심차단 (3GB/1000분)",
-   "fee": 6600,
-   "info": "3GB · 1000분 · 1000건",
+   "name": "LTE 안심차단 (1GB/1000분)",
+   "fee": 5500,
+   "info": "1GB · 1000분 · 1000건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
@@ -2972,22 +2598,242 @@
    "speed": ""
   },
   {
-   "id": "seven:PD00000318",
+   "id": "seven:PC0RB00502",
    "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (2GB/2000분)",
-   "fee": 6600,
-   "info": "2GB · 2000분 · 2000건",
+   "name": "LTE 안심차단 (5GB/1000분)",
+   "fee": 7900,
+   "info": "5GB · 1000분 · 1000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "안심차단"
+  },
+  {
+   "id": "seven:PD00000319",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (4GB/2000분)",
+   "fee": 7700,
+   "info": "4GB · 2000분 · 2000건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
    "speed": ""
   },
   {
-   "id": "seven:PC0RB00555",
+   "id": "seven:PD00000320",
    "carrier": "SK세븐모바일",
-   "name": "5G 유심 (6GB/200분)",
-   "fee": 7900,
-   "info": "6GB · 200분 · 100건",
+   "name": "LTE 유심 (6GB/2000분)",
+   "fee": 9900,
+   "info": "6GB · 2000분 · 2000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000402",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (10GB/100분)",
+   "fee": 10200,
+   "info": "10GB · 100분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00510",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (15GB/200분)",
+   "fee": 11700,
+   "info": "15GB · 200분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00491",
+   "carrier": "SK세븐모바일",
+   "name": "[셀프] LTE 유심 (10GB/2000분)",
+   "fee": 11900,
+   "info": "10GB · 2000분 · 2000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000417",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 안심 (10GB+/1000분)",
+   "fee": 12900,
+   "info": "10GB · 1000분 · 1000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "400Kbps"
+  },
+  {
+   "id": "seven:PD00000401",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (10GB/2000분)",
+   "fee": 13000,
+   "info": "10GB · 2000분 · 2000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000422",
+   "carrier": "SK세븐모바일",
+   "name": "5G 태블릿 10GB+",
+   "fee": 15400,
+   "info": "10GB · 0분 · 0건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "400Kbps"
+  },
+  {
+   "id": "seven:PC0RB00508",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (25GB/100분)",
+   "fee": 16300,
+   "info": "25GB · 100분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00506",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (25GB/300분)",
+   "fee": 18500,
+   "info": "25GB · 300분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00562",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (10GB+/1000분)",
+   "fee": 18900,
+   "info": "10GB · 1000분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
+   "id": "seven:PD00000292",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (15GB+/100분)",
+   "fee": 25300,
+   "info": "15GB · 100분 · 100건",
+   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "3Mbps"
+  },
+  {
+   "id": "seven:PC0RB00463",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (15GB+/300분)",
+   "fee": 28600,
+   "info": "15GB · 300분 · 300건",
+   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "3Mbps"
+  },
+  {
+   "id": "seven:PC0RB00492",
+   "carrier": "SK세븐모바일",
+   "name": "[셀프] LTE 유심 (11GB+)",
+   "fee": 33000,
+   "info": "11GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "3Mbps"
+  },
+  {
+   "id": "seven:PD00000418",
+   "carrier": "SK세븐모바일",
+   "name": "5G 유심 (24GB+/통화맘껏)",
+   "fee": 34900,
+   "info": "24GB · 기본제공 · 기본제공",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
+   "id": "seven:PC0RB00466",
+   "carrier": "SK세븐모바일",
+   "name": "5G 유심 (74GB+/통화맘껏)",
+   "fee": 39100,
+   "info": "74GB · 기본제공 · 기본제공",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
+   "id": "seven:PC0RB00497",
+   "carrier": "SK세븐모바일",
+   "name": "[셀프] LTE 유심 (100GB+)",
+   "fee": 40900,
+   "info": "100GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "5Mbps"
+  },
+  {
+   "id": "seven:PD00000398",
+   "carrier": "SK세븐모바일",
+   "name": "5G 유심 (110GB+/통화맘껏)",
+   "fee": 41500,
+   "info": "110GB · 기본제공 · 기본제공",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "5Mbps"
+  },
+  {
+   "id": "seven:PD00000296",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (100GB+/통화맘껏)",
+   "fee": 42000,
+   "info": "100GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "5Mbps"
+  },
+  {
+   "id": "seven:PD00000316",
+   "carrier": "SK세븐모바일",
+   "name": "5G 유심 (200GB+/통화맘껏)",
+   "fee": 47700,
+   "info": "200GB · 기본제공 · 기본제공",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "5Mbps"
+  },
+  {
+   "id": "seven:PC0RB00556",
+   "carrier": "SK세븐모바일",
+   "name": "5G 유심 (3GB/200분)",
+   "fee": 6900,
+   "info": "3GB · 200분 · 100건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
@@ -3038,6 +2884,215 @@
    "speed": ""
   },
   {
+   "id": "seven:PC0RB00499",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (8GB/2000분)",
+   "fee": 12100,
+   "info": "8GB · 2000분 · 2000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00541",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (15GB/2000분)",
+   "fee": 15000,
+   "info": "15GB · 2000분 · 2000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00563",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (8GB+/1000분)",
+   "fee": 16900,
+   "info": "8GB · 1000분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
+   "id": "seven:PC0RB00552",
+   "carrier": "SK세븐모바일",
+   "name": "5G 유심 (20GB/1000분)",
+   "fee": 17900,
+   "info": "20GB · 1000분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000378",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (7GB+/통화맘껏)",
+   "fee": 18000,
+   "info": "7GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 5GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
+   "id": "seven:PC0RB00560",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (20GB+/1000분)",
+   "fee": 24750,
+   "info": "20GB · 1000분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
+   "id": "seven:PD00000421",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (500MB/60분)",
+   "fee": 1900,
+   "info": "500MB · 60분 · 50건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000341",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (500MB/100분)",
+   "fee": 2900,
+   "info": "500MB · 100분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000284",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (1GB/100분)",
+   "fee": 3900,
+   "info": "1GB · 100분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000324",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (1GB/200분)",
+   "fee": 4510,
+   "info": "1GB · 200분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000121",
+   "carrier": "SK세븐모바일",
+   "name": "USIM 표준",
+   "fee": 5390,
+   "info": "0MB · 0분 · 0건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00489",
+   "carrier": "SK세븐모바일",
+   "name": "[셀프] LTE 유심 (4GB/2000분)",
+   "fee": 6600,
+   "info": "4GB · 2000분 · 2000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00373",
+   "carrier": "SK세븐모바일",
+   "name": "5G 유심 (3GB/1000분)",
+   "fee": 6900,
+   "info": "3GB · 1000분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00503",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 안심차단 (3GB/1000분)",
+   "fee": 6600,
+   "info": "3GB · 1000분 · 1000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "안심차단"
+  },
+  {
+   "id": "seven:PD00000318",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (2GB/2000분)",
+   "fee": 6600,
+   "info": "2GB · 2000분 · 2000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00555",
+   "carrier": "SK세븐모바일",
+   "name": "5G 유심 (6GB/200분)",
+   "fee": 7900,
+   "info": "6GB · 200분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000425",
+   "carrier": "SK세븐모바일",
+   "name": "5G 태블릿 5GB",
+   "fee": 7700,
+   "info": "5GB · 0분 · 0건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00490",
+   "carrier": "SK세븐모바일",
+   "name": "[셀프] LTE 유심 (6GB/2000분)",
+   "fee": 8800,
+   "info": "6GB · 2000분 · 2000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000413",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 복지 유심 (5GB/100분)",
+   "fee": 8800,
+   "info": "5GB · 100분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
    "id": "seven:PD00000376",
    "carrier": "SK세븐모바일",
    "name": "5G 유심 (7GB/1000분)",
@@ -3049,26 +3104,26 @@
    "speed": ""
   },
   {
-   "id": "seven:PD00000320",
+   "id": "seven:PC0RB00500",
    "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (6GB/2000분)",
-   "fee": 9900,
-   "info": "6GB · 2000분 · 2000건",
+   "name": "[셀프] LTE 유심 (1GB+)",
+   "fee": 9920,
+   "info": "1GB · 기본제공 · 기본제공",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
+   "speed": "1Mbps"
   },
   {
-   "id": "seven:PD00000402",
+   "id": "seven:PD00000415",
    "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (10GB/100분)",
-   "fee": 10200,
-   "info": "10GB · 100분 · 100건",
+   "name": "LTE 안심 (5GB+/1000분)",
+   "fee": 10120,
+   "info": "5GB · 1000분 · 1000건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
+   "speed": "400Kbps"
   },
   {
    "id": "seven:PC0RB00511",
@@ -3082,11 +3137,33 @@
    "speed": ""
   },
   {
-   "id": "seven:PC0RB00491",
+   "id": "seven:PD00000423",
    "carrier": "SK세븐모바일",
-   "name": "[셀프] LTE 유심 (10GB/2000분)",
+   "name": "5G 태블릿 10GB",
+   "fee": 11000,
+   "info": "10GB · 0분 · 0건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000375",
+   "carrier": "SK세븐모바일",
+   "name": "5G 유심 (9GB/1000분)",
    "fee": 11900,
-   "info": "10GB · 2000분 · 2000건",
+   "info": "9GB · 1000분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PC0RB00498",
+   "carrier": "SK세븐모바일",
+   "name": "[셀프] LTE 유심 (8GB/2000분)",
+   "fee": 11000,
+   "info": "8GB · 2000분 · 2000건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
@@ -3104,6 +3181,17 @@
    "speed": "400Kbps"
   },
   {
+   "id": "seven:PD00000430",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (1GB+/통화맘껏)",
+   "fee": 11000,
+   "info": "1GB · 기본제공 · 기본제공",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
    "id": "seven:PC0RB00509",
    "carrier": "SK세븐모바일",
    "name": "LTE 유심 (15GB/300분)",
@@ -3115,26 +3203,26 @@
    "speed": ""
   },
   {
-   "id": "seven:PD00000417",
+   "id": "seven:PC0RB00586",
    "carrier": "SK세븐모바일",
-   "name": "LTE 안심 (10GB+/1000분)",
+   "name": "5G 안심 (8GB+/2000분)",
    "fee": 12900,
-   "info": "10GB · 1000분 · 1000건",
+   "info": "8GB · 2000분 · 2000건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
    "speed": "400Kbps"
   },
   {
-   "id": "seven:PC0RB00499",
+   "id": "seven:PD00000424",
    "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (8GB/2000분)",
+   "name": "5G 태블릿 5GB+",
    "fee": 12100,
-   "info": "8GB · 2000분 · 2000건",
+   "info": "5GB · 0분 · 0건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
+   "speed": "400Kbps"
   },
   {
    "id": "seven:PC0RB00542",
@@ -3159,15 +3247,15 @@
    "speed": "400Kbps"
   },
   {
-   "id": "seven:PD00000401",
+   "id": "seven:PD00000382",
    "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (10GB/2000분)",
-   "fee": 13000,
-   "info": "10GB · 2000분 · 2000건",
+   "name": "LTE 유심 (3GB+/200분)",
+   "fee": 13860,
+   "info": "3GB · 200분 · 100건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
+   "speed": "1Mbps"
   },
   {
    "id": "seven:PC0RB00553",
@@ -3192,28 +3280,6 @@
    "speed": "400Kbps"
   },
   {
-   "id": "seven:PC0RB00541",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (15GB/2000분)",
-   "fee": 15000,
-   "info": "15GB · 2000분 · 2000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PD00000422",
-   "carrier": "SK세븐모바일",
-   "name": "5G 태블릿 10GB+",
-   "fee": 15400,
-   "info": "10GB · 0분 · 0건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "400Kbps"
-  },
-  {
    "id": "seven:PC0RB00564",
    "carrier": "SK세븐모바일",
    "name": "LTE 유심 (6GB+/1000분)",
@@ -3225,15 +3291,15 @@
    "speed": "1Mbps"
   },
   {
-   "id": "seven:PC0RB00563",
+   "id": "seven:PC0RB00584",
    "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (8GB+/1000분)",
+   "name": "5G 안심 (15GB+/2000분)",
    "fee": 16900,
-   "info": "8GB · 1000분 · 100건",
+   "info": "15GB · 2000분 · 2000건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
+   "speed": "400Kbps"
   },
   {
    "id": "seven:PC0RB00507",
@@ -3247,23 +3313,12 @@
    "speed": ""
   },
   {
-   "id": "seven:PC0RB00552",
+   "id": "seven:PC0RB00501",
    "carrier": "SK세븐모바일",
-   "name": "5G 유심 (20GB/1000분)",
-   "fee": 17900,
-   "info": "20GB · 1000분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00562",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (10GB+/1000분)",
+   "name": "[셀프] LTE 유심 (10GB+)",
    "fee": 18900,
-   "info": "10GB · 1000분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "info": "10GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
    "speed": "1Mbps"
@@ -3280,6 +3335,17 @@
    "speed": "400Kbps"
   },
   {
+   "id": "seven:PC0RB00464",
+   "carrier": "SK세븐모바일",
+   "name": "LTE 유심 (10GB+/통화맘껏)",
+   "fee": 20000,
+   "info": "10GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
    "id": "seven:PC0RB00561",
    "carrier": "SK세븐모바일",
    "name": "LTE 유심 (15GB+/1000분)",
@@ -3291,15 +3357,15 @@
    "speed": "1Mbps"
   },
   {
-   "id": "seven:PC0RB00560",
+   "id": "seven:PC0RB00588",
    "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (20GB+/1000분)",
-   "fee": 24750,
-   "info": "20GB · 1000분 · 100건",
+   "name": "5G 유심 (30GB/통화맘껏)",
+   "fee": 22000,
+   "info": "30GB · 기본제공 · 100건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
+   "speed": ""
   },
   {
    "id": "seven:PC0RB00589",
@@ -3308,116 +3374,6 @@
    "fee": 27500,
    "info": "30GB · 기본제공 · 100건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PD00000418",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (24GB+/통화맘껏)",
-   "fee": 34900,
-   "info": "24GB · 기본제공 · 기본제공",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PD00000174",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (11GB+/통화맘껏)",
-   "fee": 34100,
-   "info": "11GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "3Mbps"
-  },
-  {
-   "id": "seven:PC0RB00557",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (37GB+/통화맘껏)",
-   "fee": 36700,
-   "info": "37GB · 기본제공 · 기본제공",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PC0RB00466",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (74GB+/통화맘껏)",
-   "fee": 39100,
-   "info": "74GB · 기본제공 · 기본제공",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PD00000398",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (110GB+/통화맘껏)",
-   "fee": 41500,
-   "info": "110GB · 기본제공 · 기본제공",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "5Mbps"
-  },
-  {
-   "id": "seven:PD00000296",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (100GB+/통화맘껏)",
-   "fee": 42000,
-   "info": "100GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "5Mbps"
-  },
-  {
-   "id": "seven:PD00000316",
-   "carrier": "SK세븐모바일",
-   "name": "5G 유심 (200GB+/통화맘껏)",
-   "fee": 47700,
-   "info": "200GB · 기본제공 · 기본제공",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "5Mbps"
-  },
-  {
-   "id": "seven:PC0RB00501",
-   "carrier": "SK세븐모바일",
-   "name": "[셀프] LTE 유심 (10GB+)",
-   "fee": 18900,
-   "info": "10GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PD00000378",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (7GB+/통화맘껏)",
-   "fee": 18000,
-   "info": "7GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 5GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PC0RB00464",
-   "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (10GB+/통화맘껏)",
-   "fee": 20000,
-   "info": "10GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
    "speed": "1Mbps"
@@ -3434,43 +3390,54 @@
    "speed": "3Mbps"
   },
   {
-   "id": "seven:PC0RB00463",
+   "id": "seven:PD00000317",
    "carrier": "SK세븐모바일",
-   "name": "LTE 유심 (15GB+/300분)",
-   "fee": 28600,
-   "info": "15GB · 300분 · 300건",
-   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "name": "5G 유심 (15GB+/통화맘껏)",
+   "fee": 32450,
+   "info": "15GB · 기본제공 · 기본제공",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "3Mbps"
+   "speed": "1Mbps"
   },
   {
-   "id": "seven:PC0RB00492",
+   "id": "seven:PC0RB00557",
    "carrier": "SK세븐모바일",
-   "name": "[셀프] LTE 유심 (11GB+)",
-   "fee": 33000,
-   "info": "11GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "name": "5G 유심 (37GB+/통화맘껏)",
+   "fee": 36700,
+   "info": "37GB · 기본제공 · 기본제공",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "3Mbps"
+   "speed": "1Mbps"
   },
   {
-   "id": "seven:PC0RB00497",
+   "id": "seven:PC0RB00467",
    "carrier": "SK세븐모바일",
-   "name": "[셀프] LTE 유심 (100GB+)",
+   "name": "5G 유심 (54GB+/통화맘껏)",
+   "fee": 37900,
+   "info": "54GB · 기본제공 · 기본제공",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
+   "id": "seven:PC0RB00465",
+   "carrier": "SK세븐모바일",
+   "name": "5G 유심 (99GB+/통화맘껏)",
    "fee": 40900,
-   "info": "100GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "info": "99GB · 기본제공 · 기본제공",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "5Mbps"
+   "speed": "1Mbps"
   },
   {
-   "id": "seven:PD00000381",
+   "id": "seven:PC0RB00493",
    "carrier": "SK세븐모바일",
-   "name": "번개 유심 (7GB+/통화맘껏)",
-   "fee": 18000,
+   "name": "[셀프] LTE 유심 (7GB+)",
+   "fee": 16900,
    "info": "7GB · 기본제공 · 기본제공",
    "benefit": "모두의결합 추가 데이터 5GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
@@ -3478,37 +3445,26 @@
    "speed": "1Mbps"
   },
   {
-   "id": "seven:PD00000330",
+   "id": "seven:PC0RB00494",
    "carrier": "SK세븐모바일",
-   "name": "번개 유심 (4GB/2000분)",
-   "fee": 7700,
-   "info": "4GB · 2000분 · 2000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PC0RB00481",
-   "carrier": "SK세븐모바일",
-   "name": "번개 유심 (10GB+/통화맘껏)",
-   "fee": 20000,
-   "info": "10GB · 기본제공 · 기본제공",
+   "name": "[셀프] LTE 유심 (15GB+/100분)",
+   "fee": 24200,
+   "info": "15GB · 100분 · 100건",
    "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
+   "speed": "3Mbps"
   },
   {
-   "id": "seven:PD00000329",
+   "id": "seven:PD00000174",
    "carrier": "SK세븐모바일",
-   "name": "번개 유심 (2GB/2000분)",
-   "fee": 6600,
-   "info": "2GB · 2000분 · 2000건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "name": "LTE 유심 (11GB+/통화맘껏)",
+   "fee": 34100,
+   "info": "11GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
+   "speed": "3Mbps"
   },
   {
    "id": "seven:PD00000331",
@@ -3544,12 +3500,56 @@
    "speed": ""
   },
   {
+   "id": "seven:PD00000329",
+   "carrier": "SK세븐모바일",
+   "name": "번개 유심 (2GB/2000분)",
+   "fee": 6600,
+   "info": "2GB · 2000분 · 2000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000330",
+   "carrier": "SK세븐모바일",
+   "name": "번개 유심 (4GB/2000분)",
+   "fee": 7700,
+   "info": "4GB · 2000분 · 2000건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
    "id": "seven:PD00000390",
    "carrier": "SK세븐모바일",
    "name": "번개 유심 (3GB+/200분)",
    "fee": 13860,
    "info": "3GB · 200분 · 100건",
    "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
+   "id": "seven:PD00000381",
+   "carrier": "SK세븐모바일",
+   "name": "번개 유심 (7GB+/통화맘껏)",
+   "fee": 18000,
+   "info": "7GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 5GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
+   "id": "seven:PC0RB00481",
+   "carrier": "SK세븐모바일",
+   "name": "번개 유심 (10GB+/통화맘껏)",
+   "fee": 20000,
+   "info": "10GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
    "speed": "1Mbps"
@@ -3577,39 +3577,6 @@
    "speed": "3Mbps"
   },
   {
-   "id": "seven:PC0RB00528",
-   "carrier": "SK세븐모바일",
-   "name": "[Online] CMLink (10GB+)",
-   "fee": 24700,
-   "info": "10GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PC0RB00531",
-   "carrier": "SK세븐모바일",
-   "name": "[Online] CMLink (100GB+)",
-   "fee": 47850,
-   "info": "100GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "5Mbps"
-  },
-  {
-   "id": "seven:PC0RB00526",
-   "carrier": "SK세븐모바일",
-   "name": "[Online] CMLink (1GB+)",
-   "fee": 18400,
-   "info": "1GB · 기본제공 · 기본제공",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
    "id": "seven:PC0RB00527",
    "carrier": "SK세븐모바일",
    "name": "[Online] CMLink (7GB+)",
@@ -3632,6 +3599,28 @@
    "speed": "3Mbps"
   },
   {
+   "id": "seven:PC0RB00526",
+   "carrier": "SK세븐모바일",
+   "name": "[Online] CMLink (1GB+)",
+   "fee": 18400,
+   "info": "1GB · 기본제공 · 기본제공",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
+   "id": "seven:PC0RB00528",
+   "carrier": "SK세븐모바일",
+   "name": "[Online] CMLink (10GB+)",
+   "fee": 24700,
+   "info": "10GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
    "id": "seven:PC0RB00529",
    "carrier": "SK세븐모바일",
    "name": "[Online] CMLink (15GB+)",
@@ -3641,6 +3630,17 @@
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
    "speed": "3Mbps"
+  },
+  {
+   "id": "seven:PC0RB00531",
+   "carrier": "SK세븐모바일",
+   "name": "[Online] CMLink (100GB+)",
+   "fee": 47850,
+   "info": "100GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "5Mbps"
   },
   {
    "id": "seven:PC0RB00427",
@@ -3676,6 +3676,50 @@
    "speed": "1Mbps"
   },
   {
+   "id": "seven:PD00000348",
+   "carrier": "SK세븐모바일",
+   "name": "10% 포인트 (4GB/200분)",
+   "fee": 11220,
+   "info": "4GB · 200분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000349",
+   "carrier": "SK세븐모바일",
+   "name": "10% 포인트 (2GB/200분)",
+   "fee": 7590,
+   "info": "2GB · 200분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
+   "id": "seven:PD00000351",
+   "carrier": "SK세븐모바일",
+   "name": "10% 포인트 (11GB+/통화맘껏)",
+   "fee": 37400,
+   "info": "11GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "3Mbps"
+  },
+  {
+   "id": "seven:PD00000347",
+   "carrier": "SK세븐모바일",
+   "name": "10% 포인트 (6GB/200분)",
+   "fee": 11770,
+   "info": "6GB · 200분 · 100건",
+   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": ""
+  },
+  {
    "id": "seven:PD00000403",
    "carrier": "SK세븐모바일",
    "name": "10% 포인트 (10GB/2000분)",
@@ -3698,6 +3742,17 @@
    "speed": "1Mbps"
   },
   {
+   "id": "seven:PC0RB00483",
+   "carrier": "SK세븐모바일",
+   "name": "10% 포인트 (10GB+/통화맘껏)",
+   "fee": 22000,
+   "info": "10GB · 기본제공 · 기본제공",
+   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "1Mbps"
+  },
+  {
    "id": "seven:PD00000379",
    "carrier": "SK세븐모바일",
    "name": "10% 포인트 (7GB+/통화맘껏)",
@@ -3707,39 +3762,6 @@
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
    "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PD00000349",
-   "carrier": "SK세븐모바일",
-   "name": "10% 포인트 (2GB/200분)",
-   "fee": 7590,
-   "info": "2GB · 200분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PD00000347",
-   "carrier": "SK세븐모바일",
-   "name": "10% 포인트 (6GB/200분)",
-   "fee": 11770,
-   "info": "6GB · 200분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
-  },
-  {
-   "id": "seven:PD00000348",
-   "carrier": "SK세븐모바일",
-   "name": "10% 포인트 (4GB/200분)",
-   "fee": 11220,
-   "info": "4GB · 200분 · 100건",
-   "benefit": "구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": ""
   },
   {
    "id": "seven:PD00000350",
@@ -3753,21 +3775,10 @@
    "speed": "3Mbps"
   },
   {
-   "id": "seven:PC0RB00483",
+   "id": "seven:PC0RB00551",
    "carrier": "SK세븐모바일",
-   "name": "10% 포인트 (10GB+/통화맘껏)",
-   "fee": 22000,
-   "info": "10GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "1Mbps"
-  },
-  {
-   "id": "seven:PD00000351",
-   "carrier": "SK세븐모바일",
-   "name": "10% 포인트 (11GB+/통화맘껏)",
-   "fee": 37400,
+   "name": "폰케어팩 (11GB+/통화맘껏)",
+   "fee": 34100,
    "info": "11GB · 기본제공 · 기본제공",
    "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
@@ -3808,12 +3819,23 @@
    "speed": "1Mbps"
   },
   {
-   "id": "seven:PC0RB00551",
+   "id": "seven:PC0RB00569",
    "carrier": "SK세븐모바일",
-   "name": "폰케어팩 (11GB+/통화맘껏)",
-   "fee": 34100,
-   "info": "11GB · 기본제공 · 기본제공",
-   "benefit": "모두의결합 추가 데이터 20GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "name": "7 PICK (15GB+/100분)",
+   "fee": 26400,
+   "info": "15GB · 100분 · 100건",
+   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
+   "after": "",
+   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
+   "speed": "3Mbps"
+  },
+  {
+   "id": "seven:PC0RB00570",
+   "carrier": "SK세븐모바일",
+   "name": "7 PICK (15GB+/300분)",
+   "fee": 29700,
+   "info": "15GB · 300분 · 300건",
+   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
    "after": "",
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
    "speed": "3Mbps"
@@ -3863,28 +3885,6 @@
    "speed": "1Mbps"
   },
   {
-   "id": "seven:PC0RB00569",
-   "carrier": "SK세븐모바일",
-   "name": "7 PICK (15GB+/100분)",
-   "fee": 26400,
-   "info": "15GB · 100분 · 100건",
-   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "3Mbps"
-  },
-  {
-   "id": "seven:PC0RB00570",
-   "carrier": "SK세븐모바일",
-   "name": "7 PICK (15GB+/300분)",
-   "fee": 29700,
-   "info": "15GB · 300분 · 300건",
-   "benefit": "모두의결합 추가 데이터 10GB / 구매후기 작성 이벤트 GS25 2천원 / 알뜰한 결합 신세계상품권 12만원 / 가전구독 이벤트 신세계 상품권 1만원 X 15개월",
-   "after": "",
-   "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM",
-   "speed": "3Mbps"
-  },
-  {
    "id": "smart:548081b1-7872-4ea0-8f9f-b3891d19f4e9",
    "carrier": "스마텔",
    "name": "5G 스마트 125GB+",
@@ -3895,14 +3895,14 @@
    "url": "https://www.smartel.kr/phoneplan/548081b1-7872-4ea0-8f9f-b3891d19f4e9"
   },
   {
-   "id": "smart:557cfbcc-fa18-4c43-926a-8df660dfe600",
+   "id": "smart:e86b1bfb-8696-4639-84f5-a2daf96665dd",
    "carrier": "스마텔",
-   "name": "5G 스마트 95GB+(24개월)",
-   "fee": 30000,
-   "info": "95GB+ · 소진 후 3Mbps 무제한 · 기본제공 · 부가통화 300분 · 기본제공",
-   "benefit": "LGU+ · 24개월 할인 · 맥스 · 39% 할인 · 이마트24 쿠폰팩 · 매월 최대 5,000P 제공 · (24개월 간) · U+ 원칩 지금배송 · (당일 퀵) 가능 요금제",
-   "after": "24개월후 49,500원",
-   "url": "https://www.smartel.kr/phoneplan/557cfbcc-fa18-4c43-926a-8df660dfe600"
+   "name": "스마일 100GB+",
+   "fee": 19500,
+   "info": "100GB+ · 소진 후 5Mbps 무제한 · 기본제공 · 부가통화 300분 · 기본제공",
+   "benefit": "SKT · 7개월 할인 · 맥스 · 59% 할인 · 혼자 결합해도 · 24개월간 매월 20GB 추가 · SK브로드밴드 · 인터넷·TV 결합 할인",
+   "after": "7개월후 47,300원",
+   "url": "https://www.smartel.kr/phoneplan/e86b1bfb-8696-4639-84f5-a2daf96665dd"
   },
   {
    "id": "smart:c6c0e5ae-95a8-489c-9d2f-a9f7fff352a8",
@@ -3925,14 +3925,14 @@
    "url": "https://www.smartel.kr/phoneplan/682675a8-a81f-4dfa-aeb6-77e0bd6fb511"
   },
   {
-   "id": "smart:e86b1bfb-8696-4639-84f5-a2daf96665dd",
+   "id": "smart:557cfbcc-fa18-4c43-926a-8df660dfe600",
    "carrier": "스마텔",
-   "name": "스마일 100GB+",
-   "fee": 19500,
-   "info": "100GB+ · 소진 후 5Mbps 무제한 · 기본제공 · 부가통화 300분 · 기본제공",
-   "benefit": "SKT · 7개월 할인 · 맥스 · 59% 할인 · 혼자 결합해도 · 24개월간 매월 20GB 추가 · SK브로드밴드 · 인터넷·TV 결합 할인",
-   "after": "7개월후 47,300원",
-   "url": "https://www.smartel.kr/phoneplan/e86b1bfb-8696-4639-84f5-a2daf96665dd"
+   "name": "5G 스마트 95GB+(24개월)",
+   "fee": 30000,
+   "info": "95GB+ · 소진 후 3Mbps 무제한 · 기본제공 · 부가통화 300분 · 기본제공",
+   "benefit": "LGU+ · 24개월 할인 · 맥스 · 39% 할인 · 이마트24 쿠폰팩 · 매월 최대 5,000P 제공 · (24개월 간) · U+ 원칩 지금배송 · (당일 퀵) 가능 요금제",
+   "after": "24개월후 49,500원",
+   "url": "https://www.smartel.kr/phoneplan/557cfbcc-fa18-4c43-926a-8df660dfe600"
   },
   {
    "id": "smart:e8fa3325-dba1-4720-8fbf-b3609747269f",
@@ -4372,12 +4372,12 @@
    "url": "https://www.egmobile.co.kr/"
   },
   "고고모바일": {
-   "time": 1798818070780,
+   "time": 1798847302738,
    "count": 20,
    "url": "https://gogomobile.co.kr/"
   },
   "KB리브모바일": {
-   "time": 1798818070780,
+   "time": 1798847302738,
    "count": 15,
    "url": "https://m.liivm.com/"
   },
@@ -4397,7 +4397,7 @@
    "url": "https://www.sugarmobile.co.kr/rate_plan.do"
   },
   "마블링": {
-   "time": 1798818070780,
+   "time": 1798847302738,
    "count": 6,
    "url": "https://marvelring.com/rate_plan.do"
   },
@@ -4412,22 +4412,22 @@
    "url": "https://www.idowell.co.kr/rate_plan.do"
   },
   "SK세븐모바일": {
-   "time": 1798818070780,
+   "time": 1798847302738,
    "count": 123,
    "url": "https://www.sk7mobile.com/prod/data/callingPlanList.do?refCode=USIM"
   },
   "스마텔": {
-   "time": 1798818070780,
+   "time": 1798847302738,
    "count": 20,
    "url": "https://www.smartel.kr/phoneplan"
   },
   "KT스카이라이프": {
-   "time": 1798818070780,
+   "time": 1798847302738,
    "count": 19,
    "url": "https://www.skylife.co.kr/product/mobile/all"
   },
   "모나": {
-   "time": 1798818070780,
+   "time": 1798847302738,
    "count": 9,
    "url": "https://www.mobilemona.co.kr/view/plan/rate_plan.aspx"
   }
