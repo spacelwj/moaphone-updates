@@ -33,4 +33,5 @@ jobs:
           git add -- feed.json
           git diff --cached --quiet && exit 0
           git commit -m "Refresh offers $(date -u +%FT%RZ)" -- feed.json
+          git pull --rebase origin main
           git push origin HEAD:main
